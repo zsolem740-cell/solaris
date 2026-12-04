@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1796263173,
+  "timestamp": 1796353455,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -34,9 +34,9 @@
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
     "value": 0.435,
-    "valid_at": "2026-12-03T23:00:00.000Z",
-    "lag_h": -21,
-    "percentile": 0.533,
+    "valid_at": "2026-12-04T23:00:00.000Z",
+    "lag_h": -20,
+    "percentile": 0.538,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
@@ -45,10 +45,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.437,
-    "valid_at": "2026-12-03T23:00:00.000Z",
-    "lag_h": -21,
-    "percentile": 0.582,
+    "value": 0.434,
+    "valid_at": "2026-12-04T23:00:00.000Z",
+    "lag_h": -20,
+    "percentile": 0.531,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
@@ -61,20 +61,14 @@
    "period": "1991–2020",
    "window_days": 10,
    "source": "ERA5-Land (Open-Meteo archívum)",
-   "soil_built": "2026-11-26T00:24:55.757Z",
-   "precip_built": "2026-11-26T00:24:55.757Z"
+   "soil_built": "2026-12-04T03:04:15.514Z",
+   "precip_built": "2026-12-04T03:04:15.514Z"
   },
   "notes": [
    "A talajnedvesség reanalízis-elemzés (ERA5-Land), nem mérés, és néhány napos késéssel érkezik.",
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-24T14:45:25.313Z",
-    "hour": "2026-11-24T14",
-    "G": 1,
-    "V": 1
-   },
    {
     "t": "2026-11-24T15:50:24.186Z",
     "hour": "2026-11-24T15",
@@ -644,19 +638,15 @@
     "hour": "2026-12-03T01",
     "G": 1,
     "V": 0.6
+   },
+   {
+    "t": "2026-12-04T03:04:15.514Z",
+    "hour": "2026-12-04T03",
+    "G": 1,
+    "V": 0.6
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-04",
-    "n": 23,
-    "v_sum": 23,
-    "n_g": 23,
-    "g_sum": 21.551,
-    "G_min": 0.886,
-    "G_avg": 0.937,
-    "V_avg": 1
-   },
    {
     "date": "2026-11-05",
     "n": 21,
@@ -946,6 +936,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.6
+   },
+   {
+    "date": "2026-12-04",
+    "n": 1,
+    "v_sum": 0.6,
+    "n_g": 1,
+    "g_sum": 1,
+    "G_min": 1,
+    "G_avg": 1,
+    "V_avg": 0.6
    }
   ],
   "monthly_12m": [
@@ -961,10 +961,10 @@
    },
    {
     "month": "2026-12",
-    "n": 3,
-    "v_sum": 1.8,
-    "n_g": 3,
-    "g_sum": 3,
+    "n": 4,
+    "v_sum": 2.4,
+    "n_g": 4,
+    "g_sum": 4,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.6
