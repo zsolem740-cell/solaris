@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1796391983,
+  "timestamp": 1796420484,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -35,7 +35,7 @@
     "unit": "m³/m³",
     "value": 0.437,
     "valid_at": "2026-12-04T23:00:00.000Z",
-    "lag_h": -9,
+    "lag_h": -1,
     "percentile": 0.57,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
@@ -47,7 +47,7 @@
     "unit": "m³/m³",
     "value": 0.434,
     "valid_at": "2026-12-04T23:00:00.000Z",
-    "lag_h": -9,
+    "lag_h": -1,
     "percentile": 0.531,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
@@ -69,12 +69,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-24T16:51:45.455Z",
-    "hour": "2026-11-24T16",
-    "G": 1,
-    "V": 1
-   },
    {
     "t": "2026-11-24T17:39:28.360Z",
     "hour": "2026-11-24T17",
@@ -644,6 +638,12 @@
     "hour": "2026-12-04T13",
     "G": 1,
     "V": 0.6
+   },
+   {
+    "t": "2026-12-04T21:41:24.385Z",
+    "hour": "2026-12-04T21",
+    "G": 1,
+    "V": 0.6
    }
   ],
   "daily_30d": [
@@ -939,10 +939,10 @@
    },
    {
     "date": "2026-12-04",
-    "n": 2,
-    "v_sum": 1.2,
-    "n_g": 2,
-    "g_sum": 2,
+    "n": 3,
+    "v_sum": 1.8,
+    "n_g": 3,
+    "g_sum": 3,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.6
@@ -961,10 +961,10 @@
    },
    {
     "month": "2026-12",
-    "n": 5,
-    "v_sum": 3,
-    "n_g": 5,
-    "g_sum": 5,
+    "n": 6,
+    "v_sum": 3.6,
+    "n_g": 6,
+    "g_sum": 6,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.6
