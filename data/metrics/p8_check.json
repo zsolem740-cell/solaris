@@ -1,11 +1,11 @@
 {
- "timestamp": 1796353467,
+ "timestamp": 1796391983,
  "spec": "P8 v1.2",
  "summary": {
   "checked": 4,
-  "errors": 2,
+  "errors": 0,
   "deviations": 0,
-  "warnings": 0
+  "warnings": 2
  },
  "modules": {
   "M1": {
@@ -13,22 +13,22 @@
    "source": "helyi",
    "module": "M1_SOLARIS",
    "kind": "physical",
-   "errors": [
-    "a csomag 25.1 órás (> 24)"
-   ],
+   "errors": [],
    "deviations": [],
-   "warnings": []
+   "warnings": [
+    "a csomag 10.7 órás (> 3)"
+   ]
   },
   "M3": {
    "available": true,
    "source": "helyi",
    "module": "M3_LOGISTICS",
    "kind": "physical",
-   "errors": [
-    "a csomag 25.1 órás (> 24)"
-   ],
+   "errors": [],
    "deviations": [],
-   "warnings": []
+   "warnings": [
+    "a csomag 10.7 órás (> 3)"
+   ]
   },
   "M7": {
    "available": true,
