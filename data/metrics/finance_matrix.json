@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M5_FINANCE",
   "version": "1.0.0",
-  "timestamp": 1796683470,
+  "timestamp": 1796716479,
   "p8_signature": "OFFICIAL_RATES"
  },
  "core_metrics": {
@@ -23,7 +23,7 @@
     "prev": 369.95,
     "date": "2026-12-07",
     "prev_date": "2026-12-04",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": -0.265,
     "percentile": 0.481,
     "baseline_n": 1239,
@@ -39,7 +39,7 @@
     "prev": 342.39,
     "date": "2026-12-07",
     "prev_date": "2026-12-04",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": -0.681,
     "percentile": 0.665,
     "baseline_n": 1239,
@@ -55,7 +55,7 @@
     "prev": 1.0801,
     "date": "2026-12-07",
     "prev_date": "2026-12-04",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": 0.593,
     "percentile": 0.831,
     "baseline_n": 1268,
@@ -68,41 +68,7 @@
   "v_min": 0.5,
   "weights_basis": "szakértői becslés",
   "reference": {
-   "ecb_key_rates": {
-    "mrr": {
-     "value": 2.65,
-     "date": "2026-09-16",
-     "age_days": 82,
-     "last_change": {
-      "date": "2026-09-16",
-      "from": 2.4,
-      "to": 2.65
-     },
-     "changed_recently": false
-    },
-    "dfr": {
-     "value": 2.5,
-     "date": "2026-09-16",
-     "age_days": 82,
-     "last_change": {
-      "date": "2026-09-16",
-      "from": 2.25,
-      "to": 2.5
-     },
-     "changed_recently": false
-    },
-    "mlf": {
-     "value": 2.9,
-     "date": "2026-09-16",
-     "age_days": 82,
-     "last_change": {
-      "date": "2026-09-16",
-      "from": 2.65,
-      "to": 2.9
-     },
-     "changed_recently": false
-    }
-   },
+   "ecb_key_rates": null,
    "source": "EKB adatportál, FM adatsor (irányadó kamatok)",
    "note": "tájékoztató adat: nem számít a G-be és a V-be"
   },
@@ -118,15 +84,10 @@
   },
   "notes": [
    "Hivatalosan közzétett adatok (MNB, EKB), nem előrejelzés és nem ajánlás.",
-   "A csatornák súlyai szakértői becslések."
+   "A csatornák súlyai szakértői becslések.",
+   "Lekérdezési hiba: EKB mrr: HTTP 503 <html lang=\"en\"><head><title>European Central Bank</title><style type=\"text/css\" · EKB dfr: HTTP 503 <html lang=\"en\"><head><title>European Central Bank</title><style type=\"text/css\" · EKB mlf: HTTP 503 <html lang=\"en\"><head><title>European Central Bank</title><style type=\"text/css\""
   ],
   "live_24h": [
-   {
-    "t": "2026-11-25T02:56:37.648Z",
-    "hour": "2026-11-25T02",
-    "G": 1,
-    "V": 1
-   },
    {
     "t": "2026-11-25T04:02:10.648Z",
     "hour": "2026-11-25T04",
@@ -696,19 +657,15 @@
     "hour": "2026-12-07T22",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-08T07:54:39.553Z",
+    "hour": "2026-12-08T07",
+    "G": 1,
+    "V": 1
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-08",
-    "n": 24,
-    "v_sum": 24,
-    "n_g": 24,
-    "g_sum": 24,
-    "G_min": 1,
-    "G_avg": 1,
-    "V_avg": 1
-   },
    {
     "date": "2026-11-09",
     "n": 23,
@@ -998,6 +955,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 1
+   },
+   {
+    "date": "2026-12-08",
+    "n": 1,
+    "v_sum": 1,
+    "n_g": 1,
+    "g_sum": 1,
+    "G_min": 1,
+    "G_avg": 1,
+    "V_avg": 1
    }
   ],
   "monthly_12m": [
@@ -1013,10 +980,10 @@
    },
    {
     "month": "2026-12",
-    "n": 15,
-    "v_sum": 15,
-    "n_g": 15,
-    "g_sum": 15,
+    "n": 16,
+    "v_sum": 16,
+    "n_g": 16,
+    "g_sum": 16,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 1
