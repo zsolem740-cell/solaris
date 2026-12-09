@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1796791963,
+  "timestamp": 1796842099,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -33,10 +33,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.459,
+    "value": 0.451,
     "valid_at": "2026-12-09T23:00:00.000Z",
-    "lag_h": -18,
-    "percentile": 0.802,
+    "lag_h": -4,
+    "percentile": 0.731,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
@@ -45,10 +45,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.425,
+    "value": 0.426,
     "valid_at": "2026-12-09T23:00:00.000Z",
-    "lag_h": -18,
-    "percentile": 0.428,
+    "lag_h": -4,
+    "percentile": 0.442,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
@@ -69,12 +69,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-25T06:17:20.984Z",
-    "hour": "2026-11-25T06",
-    "G": 1,
-    "V": 1
-   },
    {
     "t": "2026-11-25T07:47:01.005Z",
     "hour": "2026-11-25T07",
@@ -644,6 +638,12 @@
     "hour": "2026-12-09T04",
     "G": 1,
     "V": 0.6
+   },
+   {
+    "t": "2026-12-09T18:48:19.251Z",
+    "hour": "2026-12-09T18",
+    "G": 1,
+    "V": 0.6
    }
   ],
   "daily_30d": [
@@ -939,10 +939,10 @@
    },
    {
     "date": "2026-12-09",
-    "n": 1,
-    "v_sum": 0.6,
-    "n_g": 1,
-    "g_sum": 1,
+    "n": 2,
+    "v_sum": 1.2,
+    "n_g": 2,
+    "g_sum": 2,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.6
@@ -961,13 +961,13 @@
    },
    {
     "month": "2026-12",
-    "n": 18,
-    "v_sum": 11.2,
-    "n_g": 18,
-    "g_sum": 18,
+    "n": 19,
+    "v_sum": 11.8,
+    "n_g": 19,
+    "g_sum": 19,
     "G_min": 1,
     "G_avg": 1,
-    "V_avg": 0.622
+    "V_avg": 0.621
    }
   ]
  },
