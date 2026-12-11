@@ -1,5 +1,5 @@
 {
- "timestamp": 1796889407,
+ "timestamp": 1796952366,
  "spec": "P8 v1.2",
  "summary": {
   "checked": 4,
@@ -16,7 +16,7 @@
    "errors": [],
    "deviations": [],
    "warnings": [
-    "a csomag 13.1 órás (> 3)"
+    "a csomag 17.5 órás (> 3)"
    ]
   },
   "M3": {
@@ -27,7 +27,7 @@
    "errors": [],
    "deviations": [],
    "warnings": [
-    "a csomag 13.1 órás (> 3)"
+    "a csomag 17.5 órás (> 3)"
    ]
   },
   "M7": {

@@ -2,15 +2,15 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1796889395,
+  "timestamp": 1796952366,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
   "status": "NOMINAL",
-  "stationarity_G": 0.67,
+  "stationarity_G": 1,
   "noise_S": 0.4,
   "validity_V": 0.6,
-  "atm_score": 0.1072
+  "atm_score": 0.16
  },
  "dynamic_payload": {
   "place": "Körmend",
@@ -33,11 +33,11 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.484,
-    "valid_at": "2026-12-10T23:00:00.000Z",
-    "lag_h": -15,
-    "percentile": 0.974,
-    "g": 0.34,
+    "value": 0.447,
+    "valid_at": "2026-12-11T23:00:00.000Z",
+    "lag_h": -22,
+    "percentile": 0.693,
+    "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
    "soil_rootzone": {
@@ -45,18 +45,16 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.44,
-    "valid_at": "2026-12-10T23:00:00.000Z",
-    "lag_h": -15,
-    "percentile": 0.597,
+    "value": 0.43,
+    "valid_at": "2026-12-11T23:00:00.000Z",
+    "lag_h": -22,
+    "percentile": 0.494,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
   },
   "coverage": "2/3",
-  "flags": [
-   "soil_surface_wet"
-  ],
+  "flags": [],
   "v_min": 0.5,
   "weights_basis": "szakértői becslés",
   "climatology": {
@@ -71,12 +69,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-25T08:53:14.812Z",
-    "hour": "2026-11-25T08",
-    "G": 1,
-    "V": 1
-   },
    {
     "t": "2026-11-25T10:12:18.765Z",
     "hour": "2026-11-25T10",
@@ -646,19 +638,15 @@
     "hour": "2026-12-10T07",
     "G": 0.67,
     "V": 0.6
+   },
+   {
+    "t": "2026-12-11T01:26:06.143Z",
+    "hour": "2026-12-11T01",
+    "G": 1,
+    "V": 0.6
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-11",
-    "n": 22,
-    "v_sum": 22,
-    "n_g": 22,
-    "g_sum": 21.65,
-    "G_min": 0.944,
-    "G_avg": 0.984,
-    "V_avg": 1
-   },
    {
     "date": "2026-11-12",
     "n": 24,
@@ -948,6 +936,16 @@
     "G_min": 0.67,
     "G_avg": 0.67,
     "V_avg": 0.6
+   },
+   {
+    "date": "2026-12-11",
+    "n": 1,
+    "v_sum": 0.6,
+    "n_g": 1,
+    "g_sum": 1,
+    "G_min": 1,
+    "G_avg": 1,
+    "V_avg": 0.6
    }
   ],
   "monthly_12m": [
@@ -963,13 +961,13 @@
    },
    {
     "month": "2026-12",
-    "n": 20,
-    "v_sum": 12.4,
-    "n_g": 20,
-    "g_sum": 19.67,
+    "n": 21,
+    "v_sum": 13,
+    "n_g": 21,
+    "g_sum": 20.67,
     "G_min": 0.67,
     "G_avg": 0.984,
-    "V_avg": 0.62
+    "V_avg": 0.619
    }
   ]
  },
