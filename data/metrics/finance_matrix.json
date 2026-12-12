@@ -2,15 +2,15 @@
  "header": {
   "module_id": "M5_FINANCE",
   "version": "1.0.0",
-  "timestamp": 1797008666,
+  "timestamp": 1797064908,
   "p8_signature": "OFFICIAL_RATES"
  },
  "core_metrics": {
-  "status": "NOMINAL",
+  "status": "INSUFFICIENT_DATA",
   "stationarity_G": 1,
-  "noise_S": 0,
-  "validity_V": 1,
-  "atm_score": 0
+  "noise_S": 0.8,
+  "validity_V": 0.2,
+  "atm_score": 0.64
  },
  "dynamic_payload": {
   "channels": {
@@ -19,32 +19,32 @@
     "type": "official",
     "source": "MNB hivatalos devizaárfolyam (arfolyamok.asmx)",
     "unit": "HUF/EUR",
-    "value": 368.31,
-    "prev": 367.56,
-    "date": "2026-12-11",
-    "prev_date": "2026-12-10",
-    "age_days": 0,
-    "chg_pct": 0.204,
-    "percentile": 0.372,
+    "value": null,
+    "prev": null,
+    "date": null,
+    "prev_date": null,
+    "age_days": null,
+    "chg_pct": null,
+    "percentile": null,
     "baseline_n": 1239,
-    "g": 1,
-    "note": null
+    "g": null,
+    "note": "nincs elég friss hivatalos adat"
    },
    "huf_usd": {
     "label": "USD/HUF – az MNB hivatalos napi árfolyama",
     "type": "official",
     "source": "MNB hivatalos devizaárfolyam (arfolyamok.asmx)",
     "unit": "HUF/USD",
-    "value": 339.83,
-    "prev": 338.24,
-    "date": "2026-12-11",
-    "prev_date": "2026-12-10",
-    "age_days": 0,
-    "chg_pct": 0.47,
-    "percentile": 0.508,
+    "value": null,
+    "prev": null,
+    "date": null,
+    "prev_date": null,
+    "age_days": null,
+    "chg_pct": null,
+    "percentile": null,
     "baseline_n": 1239,
-    "g": 1,
-    "note": null
+    "g": null,
+    "note": "nincs elég friss hivatalos adat"
    },
    "eur_usd": {
     "label": "EUR/USD – az EKB hivatalos referencia-árfolyama",
@@ -55,7 +55,7 @@
     "prev": 1.0855,
     "date": "2026-12-11",
     "prev_date": "2026-12-10",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": -0.322,
     "percentile": 0.604,
     "baseline_n": 1268,
@@ -63,7 +63,7 @@
     "note": null
    }
   },
-  "coverage": "3/3",
+  "coverage": "1/3",
   "flags": [],
   "v_min": 0.5,
   "weights_basis": "szakértői becslés",
@@ -72,7 +72,7 @@
     "mrr": {
      "value": 2.65,
      "date": "2026-09-16",
-     "age_days": 86,
+     "age_days": 87,
      "last_change": {
       "date": "2026-09-16",
       "from": 2.4,
@@ -83,7 +83,7 @@
     "dfr": {
      "value": 2.5,
      "date": "2026-09-16",
-     "age_days": 86,
+     "age_days": 87,
      "last_change": {
       "date": "2026-09-16",
       "from": 2.25,
@@ -94,7 +94,7 @@
     "mlf": {
      "value": 2.9,
      "date": "2026-09-16",
-     "age_days": 86,
+     "age_days": 87,
      "last_change": {
       "date": "2026-09-16",
       "from": 2.65,
@@ -118,15 +118,10 @@
   },
   "notes": [
    "Hivatalosan közzétett adatok (MNB, EKB), nem előrejelzés és nem ajánlás.",
-   "A csatornák súlyai szakértői becslések."
+   "A csatornák súlyai szakértői becslések.",
+   "Lekérdezési hiba: MNB: fetch failed"
   ],
   "live_24h": [
-   {
-    "t": "2026-11-25T11:17:21.472Z",
-    "hour": "2026-11-25T11",
-    "G": 0.865,
-    "V": 1
-   },
    {
     "t": "2026-11-25T12:21:22.054Z",
     "hour": "2026-11-25T12",
@@ -696,19 +691,15 @@
     "hour": "2026-12-11T17",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-12T08:41:48.591Z",
+    "hour": "2026-12-12T08",
+    "G": 1,
+    "V": 0.2
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-12",
-    "n": 24,
-    "v_sum": 23.8,
-    "n_g": 24,
-    "g_sum": 23.74,
-    "G_min": 0.974,
-    "G_avg": 0.989,
-    "V_avg": 0.992
-   },
    {
     "date": "2026-11-13",
     "n": 24,
@@ -998,6 +989,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 1
+   },
+   {
+    "date": "2026-12-12",
+    "n": 1,
+    "v_sum": 0.2,
+    "n_g": 1,
+    "g_sum": 1,
+    "G_min": 1,
+    "G_avg": 1,
+    "V_avg": 0.2
    }
   ],
   "monthly_12m": [
@@ -1013,13 +1014,13 @@
    },
    {
     "month": "2026-12",
-    "n": 22,
-    "v_sum": 21.8,
-    "n_g": 22,
-    "g_sum": 22,
+    "n": 23,
+    "v_sum": 22,
+    "n_g": 23,
+    "g_sum": 23,
     "G_min": 1,
     "G_avg": 1,
-    "V_avg": 0.991
+    "V_avg": 0.957
    }
   ]
  },
