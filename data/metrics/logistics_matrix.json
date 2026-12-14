@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M3_LOGISTICS",
   "version": "1.1.0",
-  "timestamp": 1797224344,
+  "timestamp": 1797286708,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -14,23 +14,6 @@
  },
  "dynamic_payload": {
   "live_24h": [
-   {
-    "t": "2026-11-25T15:44:20.413Z",
-    "hour": "2026-11-25T15",
-    "G": 1,
-    "V": 0.8,
-    "ch": {
-     "rhine_kaub": {
-      "cm": 240,
-      "g": 1
-     },
-     "danube_passau": {
-      "cm": 414,
-      "g": 1
-     },
-     "border_hu": null
-    }
-   },
    {
     "t": "2026-11-25T16:49:51.408Z",
     "hour": "2026-11-25T16",
@@ -1645,6 +1628,23 @@
      },
      "border_hu": null
     }
+   },
+   {
+    "t": "2026-12-14T22:18:28.107Z",
+    "hour": "2026-12-14T22",
+    "G": 1,
+    "V": 0.8,
+    "ch": {
+     "rhine_kaub": {
+      "cm": 219,
+      "g": 1
+     },
+     "danube_passau": {
+      "cm": 470,
+      "g": 1
+     },
+     "border_hu": null
+    }
    }
   ],
   "daily_30d": [
@@ -1940,10 +1940,10 @@
    },
    {
     "date": "2026-12-14",
-    "n": 1,
-    "v_sum": 0.8,
-    "n_g": 1,
-    "g_sum": 1,
+    "n": 2,
+    "v_sum": 1.6,
+    "n_g": 2,
+    "g_sum": 2,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.8
@@ -1962,12 +1962,12 @@
    },
    {
     "month": "2026-12",
-    "n": 26,
-    "v_sum": 20.8,
-    "n_g": 26,
-    "g_sum": 25.237,
+    "n": 27,
+    "v_sum": 21.6,
+    "n_g": 27,
+    "g_sum": 26.237,
     "G_min": 0.895,
-    "G_avg": 0.971,
+    "G_avg": 0.972,
     "V_avg": 0.8
    }
   ],
@@ -1975,8 +1975,8 @@
    "rhine_kaub": {
     "label": "Rajna · Kaub",
     "station": "KAUB",
-    "cm": 236,
-    "measured_at": "2026-12-14T05:45:00+01:00",
+    "cm": 219,
+    "measured_at": "2026-12-14T23:15:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 640,
@@ -2002,8 +2002,8 @@
    "danube_passau": {
     "label": "Duna · Passau (Németország)",
     "station": "PASSAU DONAU",
-    "cm": 462,
-    "measured_at": "2026-12-14T05:45:00+01:00",
+    "cm": 470,
+    "measured_at": "2026-12-14T23:15:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 780,
