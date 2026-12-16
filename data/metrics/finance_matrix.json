@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M5_FINANCE",
   "version": "1.0.0",
-  "timestamp": 1797406844,
+  "timestamp": 1797445569,
   "p8_signature": "OFFICIAL_RATES"
  },
  "core_metrics": {
@@ -19,13 +19,13 @@
     "type": "official",
     "source": "MNB hivatalos devizaárfolyam (arfolyamok.asmx)",
     "unit": "HUF/EUR",
-    "value": 368.08,
-    "prev": 368.13,
-    "date": "2026-12-15",
-    "prev_date": "2026-12-14",
-    "age_days": 1,
-    "chg_pct": -0.014,
-    "percentile": 0.025,
+    "value": 367.84,
+    "prev": 368.08,
+    "date": "2026-12-16",
+    "prev_date": "2026-12-15",
+    "age_days": 0,
+    "chg_pct": -0.065,
+    "percentile": 0.122,
     "baseline_n": 1239,
     "g": 1,
     "note": null
@@ -35,13 +35,13 @@
     "type": "official",
     "source": "MNB hivatalos devizaárfolyam (arfolyamok.asmx)",
     "unit": "HUF/USD",
-    "value": 342.65,
-    "prev": 342,
-    "date": "2026-12-15",
-    "prev_date": "2026-12-14",
-    "age_days": 1,
-    "chg_pct": 0.19,
-    "percentile": 0.229,
+    "value": 343.07,
+    "prev": 342.65,
+    "date": "2026-12-16",
+    "prev_date": "2026-12-15",
+    "age_days": 0,
+    "chg_pct": 0.123,
+    "percentile": 0.142,
     "baseline_n": 1239,
     "g": 1,
     "note": null
@@ -51,13 +51,13 @@
     "type": "official",
     "source": "EKB adatportál, EXR/D.USD.EUR.SP00.A (hivatalos referencia-árfolyam)",
     "unit": "USD/EUR",
-    "value": 1.0733,
-    "prev": 1.0754,
-    "date": "2026-12-15",
-    "prev_date": "2026-12-14",
-    "age_days": 1,
-    "chg_pct": -0.195,
-    "percentile": 0.404,
+    "value": 1.0704,
+    "prev": 1.0733,
+    "date": "2026-12-16",
+    "prev_date": "2026-12-15",
+    "age_days": 0,
+    "chg_pct": -0.27,
+    "percentile": 0.518,
     "baseline_n": 1268,
     "g": 1,
     "note": null
@@ -121,12 +121,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-25T18:22:15.760Z",
-    "hour": "2026-11-25T18",
-    "G": 0.865,
-    "V": 1
-   },
    {
     "t": "2026-11-25T19:22:53.416Z",
     "hour": "2026-11-25T19",
@@ -696,6 +690,12 @@
     "hour": "2026-12-16T07",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-16T18:26:09.813Z",
+    "hour": "2026-12-16T18",
+    "G": 1,
+    "V": 1
    }
   ],
   "daily_30d": [
@@ -991,10 +991,10 @@
    },
    {
     "date": "2026-12-16",
-    "n": 1,
-    "v_sum": 1,
-    "n_g": 1,
-    "g_sum": 1,
+    "n": 2,
+    "v_sum": 2,
+    "n_g": 2,
+    "g_sum": 2,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 1
@@ -1013,13 +1013,13 @@
    },
    {
     "month": "2026-12",
-    "n": 29,
-    "v_sum": 28,
-    "n_g": 29,
-    "g_sum": 29,
+    "n": 30,
+    "v_sum": 29,
+    "n_g": 30,
+    "g_sum": 30,
     "G_min": 1,
     "G_avg": 1,
-    "V_avg": 0.966
+    "V_avg": 0.967
    }
   ]
  },
