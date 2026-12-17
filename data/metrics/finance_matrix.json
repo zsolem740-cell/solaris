@@ -2,15 +2,15 @@
  "header": {
   "module_id": "M5_FINANCE",
   "version": "1.0.0",
-  "timestamp": 1797445569,
+  "timestamp": 1797467635,
   "p8_signature": "OFFICIAL_RATES"
  },
  "core_metrics": {
   "status": "NOMINAL",
   "stationarity_G": 1,
-  "noise_S": 0,
-  "validity_V": 1,
-  "atm_score": 0
+  "noise_S": 0.2,
+  "validity_V": 0.8,
+  "atm_score": 0.04
  },
  "dynamic_payload": {
   "channels": {
@@ -23,7 +23,7 @@
     "prev": 368.08,
     "date": "2026-12-16",
     "prev_date": "2026-12-15",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": -0.065,
     "percentile": 0.122,
     "baseline_n": 1239,
@@ -39,7 +39,7 @@
     "prev": 342.65,
     "date": "2026-12-16",
     "prev_date": "2026-12-15",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": 0.123,
     "percentile": 0.142,
     "baseline_n": 1239,
@@ -51,19 +51,19 @@
     "type": "official",
     "source": "EKB adatportál, EXR/D.USD.EUR.SP00.A (hivatalos referencia-árfolyam)",
     "unit": "USD/EUR",
-    "value": 1.0704,
-    "prev": 1.0733,
-    "date": "2026-12-16",
-    "prev_date": "2026-12-15",
-    "age_days": 0,
-    "chg_pct": -0.27,
-    "percentile": 0.518,
+    "value": null,
+    "prev": null,
+    "date": null,
+    "prev_date": null,
+    "age_days": null,
+    "chg_pct": null,
+    "percentile": null,
     "baseline_n": 1268,
-    "g": 1,
-    "note": null
+    "g": null,
+    "note": "nincs elég friss hivatalos adat"
    }
   },
-  "coverage": "3/3",
+  "coverage": "2/3",
   "flags": [],
   "v_min": 0.5,
   "weights_basis": "szakértői becslés",
@@ -72,7 +72,7 @@
     "mrr": {
      "value": 2.65,
      "date": "2026-09-16",
-     "age_days": 91,
+     "age_days": 92,
      "last_change": {
       "date": "2026-09-16",
       "from": 2.4,
@@ -83,22 +83,11 @@
     "dfr": {
      "value": 2.5,
      "date": "2026-09-16",
-     "age_days": 91,
+     "age_days": 92,
      "last_change": {
       "date": "2026-09-16",
       "from": 2.25,
       "to": 2.5
-     },
-     "changed_recently": false
-    },
-    "mlf": {
-     "value": 2.9,
-     "date": "2026-09-16",
-     "age_days": 91,
-     "last_change": {
-      "date": "2026-09-16",
-      "from": 2.65,
-      "to": 2.9
      },
      "changed_recently": false
     }
@@ -118,15 +107,10 @@
   },
   "notes": [
    "Hivatalosan közzétett adatok (MNB, EKB), nem előrejelzés és nem ajánlás.",
-   "A csatornák súlyai szakértői becslések."
+   "A csatornák súlyai szakértői becslések.",
+   "Lekérdezési hiba: EKB EXR: This operation was aborted · EKB mlf: This operation was aborted"
   ],
   "live_24h": [
-   {
-    "t": "2026-11-25T19:22:53.416Z",
-    "hour": "2026-11-25T19",
-    "G": 0.865,
-    "V": 1
-   },
    {
     "t": "2026-11-25T20:26:12.923Z",
     "hour": "2026-11-25T20",
@@ -696,19 +680,15 @@
     "hour": "2026-12-16T18",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-17T00:33:55.554Z",
+    "hour": "2026-12-17T00",
+    "G": 1,
+    "V": 0.8
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-17",
-    "n": 23,
-    "v_sum": 23,
-    "n_g": 23,
-    "g_sum": 23,
-    "G_min": 1,
-    "G_avg": 1,
-    "V_avg": 1
-   },
    {
     "date": "2026-11-18",
     "n": 21,
@@ -998,6 +978,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 1
+   },
+   {
+    "date": "2026-12-17",
+    "n": 1,
+    "v_sum": 0.8,
+    "n_g": 1,
+    "g_sum": 1,
+    "G_min": 1,
+    "G_avg": 1,
+    "V_avg": 0.8
    }
   ],
   "monthly_12m": [
@@ -1013,13 +1003,13 @@
    },
    {
     "month": "2026-12",
-    "n": 30,
-    "v_sum": 29,
-    "n_g": 30,
-    "g_sum": 30,
+    "n": 31,
+    "v_sum": 29.8,
+    "n_g": 31,
+    "g_sum": 31,
     "G_min": 1,
     "G_avg": 1,
-    "V_avg": 0.967
+    "V_avg": 0.961
    }
   ]
  },
