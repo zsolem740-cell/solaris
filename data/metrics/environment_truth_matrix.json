@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M1_SOLARIS",
   "version": "1.1.0",
-  "timestamp": 1797532882,
+  "timestamp": 1797546808,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -14,18 +14,18 @@
  },
  "dynamic_payload": {
   "place": "Körmend",
-  "solar_wind_speed_kms": 379.3,
-  "bz_vector_nt": 4.232,
-  "kp_index": 1.67,
+  "solar_wind_speed_kms": 388.7,
+  "bz_vector_nt": 2.309,
+  "kp_index": 0.33,
   "kp_max_24h": 2.67,
-  "flare_level": "B1.9",
-  "wind_gust_kmh": 10,
+  "flare_level": "B1.7",
+  "wind_gust_kmh": 34,
   "pressure_drop_3h": 1.9,
-  "pressure_hpa": 1021.4,
+  "pressure_hpa": 1020.6,
   "earthquake_max_mag": 0,
   "earthquake_count_local_24h": 0,
-  "earthquake_global_max_mag_24h": 5.7,
-  "csi_sigma": 0.211,
+  "earthquake_global_max_mag_24h": 5.1,
+  "csi_sigma": 0.222,
   "sources_ok": "14/14",
   "flags": [],
   "stress_components": {
@@ -40,12 +40,6 @@
   },
   "risk_score": 0,
   "live_24h": [
-   {
-    "t": "2026-11-25T23:25:14.545Z",
-    "hour": "2026-11-25T23",
-    "G": 0.865,
-    "V": 1
-   },
    {
     "t": "2026-11-26T00:28:22.536Z",
     "hour": "2026-11-26T00",
@@ -615,6 +609,12 @@
     "hour": "2026-12-17T18",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-17T22:33:28.248Z",
+    "hour": "2026-12-17T22",
+    "G": 1,
+    "V": 1
    }
   ],
   "daily_30d": [
@@ -910,13 +910,13 @@
    },
    {
     "date": "2026-12-17",
-    "n": 4,
-    "v_sum": 3.929,
-    "n_g": 4,
-    "g_sum": 3.994,
+    "n": 5,
+    "v_sum": 4.929,
+    "n_g": 5,
+    "g_sum": 4.994,
     "G_min": 0.994,
     "G_avg": 0.999,
-    "V_avg": 0.982
+    "V_avg": 0.986
    }
   ],
   "monthly_12m": [
@@ -932,13 +932,13 @@
    },
    {
     "month": "2026-12",
-    "n": 34,
-    "v_sum": 33.529,
-    "n_g": 34,
-    "g_sum": 29.135,
+    "n": 35,
+    "v_sum": 34.529,
+    "n_g": 35,
+    "g_sum": 30.135,
     "G_min": 0.641,
-    "G_avg": 0.857,
-    "V_avg": 0.986
+    "G_avg": 0.861,
+    "V_avg": 0.987
    }
   ]
  },

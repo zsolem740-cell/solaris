@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M3_LOGISTICS",
   "version": "1.1.0",
-  "timestamp": 1797532883,
+  "timestamp": 1797546808,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -14,23 +14,6 @@
  },
  "dynamic_payload": {
   "live_24h": [
-   {
-    "t": "2026-11-25T23:25:14.926Z",
-    "hour": "2026-11-25T23",
-    "G": 1,
-    "V": 0.8,
-    "ch": {
-     "rhine_kaub": {
-      "cm": 237,
-      "g": 1
-     },
-     "danube_passau": {
-      "cm": 418,
-      "g": 1
-     },
-     "border_hu": null
-    }
-   },
    {
     "t": "2026-11-26T00:28:22.796Z",
     "hour": "2026-11-26T00",
@@ -1645,6 +1628,23 @@
      },
      "border_hu": null
     }
+   },
+   {
+    "t": "2026-12-17T22:33:28.683Z",
+    "hour": "2026-12-17T22",
+    "G": 1,
+    "V": 0.8,
+    "ch": {
+     "rhine_kaub": {
+      "cm": 186,
+      "g": 1
+     },
+     "danube_passau": {
+      "cm": 454,
+      "g": 1
+     },
+     "border_hu": null
+    }
    }
   ],
   "daily_30d": [
@@ -1940,10 +1940,10 @@
    },
    {
     "date": "2026-12-17",
-    "n": 4,
-    "v_sum": 3.2,
-    "n_g": 4,
-    "g_sum": 4,
+    "n": 5,
+    "v_sum": 4,
+    "n_g": 5,
+    "g_sum": 5,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.8
@@ -1962,10 +1962,10 @@
    },
    {
     "month": "2026-12",
-    "n": 34,
-    "v_sum": 27.2,
-    "n_g": 34,
-    "g_sum": 33.237,
+    "n": 35,
+    "v_sum": 28,
+    "n_g": 35,
+    "g_sum": 34.237,
     "G_min": 0.895,
     "G_avg": 0.978,
     "V_avg": 0.8
@@ -1976,7 +1976,7 @@
     "label": "Rajna · Kaub",
     "station": "KAUB",
     "cm": 186,
-    "measured_at": "2026-12-17T19:30:00+01:00",
+    "measured_at": "2026-12-17T23:30:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 640,
@@ -2002,8 +2002,8 @@
    "danube_passau": {
     "label": "Duna · Passau (Németország)",
     "station": "PASSAU DONAU",
-    "cm": 463,
-    "measured_at": "2026-12-17T19:30:00+01:00",
+    "cm": 454,
+    "measured_at": "2026-12-17T23:30:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 780,

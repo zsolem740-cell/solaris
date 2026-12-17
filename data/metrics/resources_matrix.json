@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1797532878,
+  "timestamp": 1797546804,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -32,10 +32,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.445,
+    "value": 0.442,
     "valid_at": "2026-12-17T23:00:00.000Z",
-    "lag_h": -4,
-    "percentile": 0.667,
+    "lag_h": 0,
+    "percentile": 0.629,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
@@ -44,10 +44,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.437,
+    "value": 0.436,
     "valid_at": "2026-12-17T23:00:00.000Z",
-    "lag_h": -4,
-    "percentile": 0.544,
+    "lag_h": 0,
+    "percentile": 0.532,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
@@ -68,12 +68,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-25T23:25:09.742Z",
-    "hour": "2026-11-25T23",
-    "G": 0.899,
-    "V": 1
-   },
    {
     "t": "2026-11-26T00:24:55.757Z",
     "hour": "2026-11-26T00",
@@ -643,6 +637,12 @@
     "hour": "2026-12-17T18",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-17T22:33:24.688Z",
+    "hour": "2026-12-17T22",
+    "G": 1,
+    "V": 1
    }
   ],
   "daily_30d": [
@@ -938,13 +938,13 @@
    },
    {
     "date": "2026-12-17",
-    "n": 4,
-    "v_sum": 2.8,
-    "n_g": 4,
-    "g_sum": 4,
+    "n": 5,
+    "v_sum": 3.8,
+    "n_g": 5,
+    "g_sum": 5,
     "G_min": 1,
     "G_avg": 1,
-    "V_avg": 0.7
+    "V_avg": 0.76
    }
   ],
   "monthly_12m": [
@@ -960,13 +960,13 @@
    },
    {
     "month": "2026-12",
-    "n": 34,
-    "v_sum": 21.2,
-    "n_g": 34,
-    "g_sum": 33.67,
+    "n": 35,
+    "v_sum": 22.2,
+    "n_g": 35,
+    "g_sum": 34.67,
     "G_min": 0.67,
-    "G_avg": 0.99,
-    "V_avg": 0.624
+    "G_avg": 0.991,
+    "V_avg": 0.634
    }
   ]
  },
