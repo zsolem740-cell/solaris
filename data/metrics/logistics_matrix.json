@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M3_LOGISTICS",
   "version": "1.1.0",
-  "timestamp": 1797602560,
+  "timestamp": 1797619571,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -14,23 +14,6 @@
  },
  "dynamic_payload": {
   "live_24h": [
-   {
-    "t": "2026-11-26T03:59:27.663Z",
-    "hour": "2026-11-26T03",
-    "G": 1,
-    "V": 0.8,
-    "ch": {
-     "rhine_kaub": {
-      "cm": 236,
-      "g": 1
-     },
-     "danube_passau": {
-      "cm": 413,
-      "g": 1
-     },
-     "border_hu": null
-    }
-   },
    {
     "t": "2026-11-26T05:09:23.846Z",
     "hour": "2026-11-26T05",
@@ -1645,6 +1628,23 @@
      },
      "border_hu": null
     }
+   },
+   {
+    "t": "2026-12-18T18:46:11.789Z",
+    "hour": "2026-12-18T18",
+    "G": 1,
+    "V": 0.8,
+    "ch": {
+     "rhine_kaub": {
+      "cm": 172,
+      "g": 1
+     },
+     "danube_passau": {
+      "cm": 441,
+      "g": 1
+     },
+     "border_hu": null
+    }
    }
   ],
   "daily_30d": [
@@ -1940,10 +1940,10 @@
    },
    {
     "date": "2026-12-18",
-    "n": 3,
-    "v_sum": 2.4,
-    "n_g": 3,
-    "g_sum": 3,
+    "n": 4,
+    "v_sum": 3.2,
+    "n_g": 4,
+    "g_sum": 4,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.8
@@ -1962,10 +1962,10 @@
    },
    {
     "month": "2026-12",
-    "n": 38,
-    "v_sum": 30.4,
-    "n_g": 38,
-    "g_sum": 37.237,
+    "n": 39,
+    "v_sum": 31.2,
+    "n_g": 39,
+    "g_sum": 38.237,
     "G_min": 0.895,
     "G_avg": 0.98,
     "V_avg": 0.8
@@ -1975,8 +1975,8 @@
    "rhine_kaub": {
     "label": "Rajna · Kaub",
     "station": "KAUB",
-    "cm": 177,
-    "measured_at": "2026-12-18T15:00:00+01:00",
+    "cm": 172,
+    "measured_at": "2026-12-18T19:30:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 640,
@@ -2002,8 +2002,8 @@
    "danube_passau": {
     "label": "Duna · Passau (Németország)",
     "station": "PASSAU DONAU",
-    "cm": 448,
-    "measured_at": "2026-12-18T15:00:00+01:00",
+    "cm": 441,
+    "measured_at": "2026-12-18T19:30:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 780,
