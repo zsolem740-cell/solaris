@@ -2,31 +2,31 @@
  "header": {
   "module_id": "M1_SOLARIS",
   "version": "1.1.0",
-  "timestamp": 1797546808,
+  "timestamp": 1797558177,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
   "status": "NOMINAL",
-  "stationarity_G": 1,
+  "stationarity_G": 0.956,
   "noise_S": 0,
   "validity_V": 1,
   "atm_score": 0
  },
  "dynamic_payload": {
   "place": "Körmend",
-  "solar_wind_speed_kms": 388.7,
-  "bz_vector_nt": 2.309,
-  "kp_index": 0.33,
+  "solar_wind_speed_kms": 387.2,
+  "bz_vector_nt": 1.123,
+  "kp_index": 2.33,
   "kp_max_24h": 2.67,
-  "flare_level": "B1.7",
-  "wind_gust_kmh": 34,
-  "pressure_drop_3h": 1.9,
-  "pressure_hpa": 1020.6,
+  "flare_level": "B1.8",
+  "wind_gust_kmh": 38,
+  "pressure_drop_3h": 2.7,
+  "pressure_hpa": 1018.8,
   "earthquake_max_mag": 0,
   "earthquake_count_local_24h": 0,
   "earthquake_global_max_mag_24h": 5.1,
-  "csi_sigma": 0.222,
-  "sources_ok": "14/14",
+  "csi_sigma": 0.245,
+  "sources_ok": "15/15",
   "flags": [],
   "stress_components": {
    "kp": 0,
@@ -35,17 +35,11 @@
    "flare": 0,
    "quake": 0,
    "gust": 0,
-   "dp": 0,
+   "dp": 0.088,
    "csi": 0
   },
-  "risk_score": 0,
+  "risk_score": 4,
   "live_24h": [
-   {
-    "t": "2026-11-26T00:28:22.536Z",
-    "hour": "2026-11-26T00",
-    "G": 0.853,
-    "V": 1
-   },
    {
     "t": "2026-11-26T01:55:32.324Z",
     "hour": "2026-11-26T01",
@@ -615,19 +609,15 @@
     "hour": "2026-12-17T22",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-18T01:42:57.426Z",
+    "hour": "2026-12-18T01",
+    "G": 0.956,
+    "V": 1
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-18",
-    "n": 21,
-    "v_sum": 19.667,
-    "n_g": 21,
-    "g_sum": 13.726,
-    "G_min": 0.474,
-    "G_avg": 0.654,
-    "V_avg": 0.937
-   },
    {
     "date": "2026-11-19",
     "n": 23,
@@ -917,6 +907,16 @@
     "G_min": 0.994,
     "G_avg": 0.999,
     "V_avg": 0.986
+   },
+   {
+    "date": "2026-12-18",
+    "n": 1,
+    "v_sum": 1,
+    "n_g": 1,
+    "g_sum": 0.956,
+    "G_min": 0.956,
+    "G_avg": 0.956,
+    "V_avg": 1
    }
   ],
   "monthly_12m": [
@@ -932,12 +932,12 @@
    },
    {
     "month": "2026-12",
-    "n": 35,
-    "v_sum": 34.529,
-    "n_g": 35,
-    "g_sum": 30.135,
+    "n": 36,
+    "v_sum": 35.529,
+    "n_g": 36,
+    "g_sum": 31.091,
     "G_min": 0.641,
-    "G_avg": 0.861,
+    "G_avg": 0.864,
     "V_avg": 0.987
    }
   ]
