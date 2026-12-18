@@ -2,31 +2,31 @@
  "header": {
   "module_id": "M1_SOLARIS",
   "version": "1.1.0",
-  "timestamp": 1797619571,
+  "timestamp": 1797632961,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
   "status": "NOMINAL",
-  "stationarity_G": 0.967,
+  "stationarity_G": 0.99,
   "noise_S": 0,
   "validity_V": 1,
   "atm_score": 0
  },
  "dynamic_payload": {
   "place": "Körmend",
-  "solar_wind_speed_kms": 345,
-  "bz_vector_nt": -2.7220000000000004,
+  "solar_wind_speed_kms": 344.1,
+  "bz_vector_nt": 4.18,
   "kp_index": 1,
-  "kp_max_24h": 2.67,
-  "flare_level": "B1.6",
-  "wind_gust_kmh": 42,
-  "pressure_drop_3h": 1.5,
-  "pressure_hpa": 1011.2,
+  "kp_max_24h": 3.33,
+  "flare_level": "B1.4",
+  "wind_gust_kmh": 38,
+  "pressure_drop_3h": 1.3,
+  "pressure_hpa": 1010.2,
   "earthquake_max_mag": 0,
   "earthquake_count_local_24h": 0,
   "earthquake_global_max_mag_24h": 7.1,
-  "csi_sigma": 0.334,
-  "sources_ok": "15/15",
+  "csi_sigma": 0.342,
+  "sources_ok": "14/14",
   "flags": [],
   "stress_components": {
    "kp": 0,
@@ -34,18 +34,12 @@
    "wind": 0,
    "flare": 0,
    "quake": 0,
-   "gust": 0.035,
+   "gust": 0,
    "dp": 0,
-   "csi": 0.017
+   "csi": 0.021
   },
-  "risk_score": 3,
+  "risk_score": 1,
   "live_24h": [
-   {
-    "t": "2026-11-26T05:09:23.642Z",
-    "hour": "2026-11-26T05",
-    "G": 0.905,
-    "V": 0.667
-   },
    {
     "t": "2026-11-26T06:17:06.479Z",
     "hour": "2026-11-26T06",
@@ -615,6 +609,12 @@
     "hour": "2026-12-18T18",
     "G": 0.967,
     "V": 1
+   },
+   {
+    "t": "2026-12-18T22:29:21.692Z",
+    "hour": "2026-12-18T22",
+    "G": 0.99,
+    "V": 1
    }
   ],
   "daily_30d": [
@@ -910,12 +910,12 @@
    },
    {
     "date": "2026-12-18",
-    "n": 4,
-    "v_sum": 4,
-    "n_g": 4,
-    "g_sum": 3.842,
+    "n": 5,
+    "v_sum": 5,
+    "n_g": 5,
+    "g_sum": 4.832,
     "G_min": 0.93,
-    "G_avg": 0.961,
+    "G_avg": 0.966,
     "V_avg": 1
    }
   ],
@@ -932,12 +932,12 @@
    },
    {
     "month": "2026-12",
-    "n": 39,
-    "v_sum": 38.529,
-    "n_g": 39,
-    "g_sum": 33.977,
+    "n": 40,
+    "v_sum": 39.529,
+    "n_g": 40,
+    "g_sum": 34.967,
     "G_min": 0.641,
-    "G_avg": 0.871,
+    "G_avg": 0.874,
     "V_avg": 0.988
    }
   ]
