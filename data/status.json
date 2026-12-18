@@ -1,106 +1,104 @@
 {
- "updated": "2026-12-18T07:18:47.741Z",
+ "updated": "2026-12-18T14:02:14.977Z",
  "ok": true,
  "place": "Körmend",
  "notify": {
   "configured": true,
-  "attempted": 1,
-  "sent": 1
+  "attempted": 0,
+  "sent": 0
  },
  "sources": {
+  "noaa_wind": {
+   "ok": true,
+   "ms": 49
+  },
   "noaa_kp": {
    "ok": true,
-   "ms": 173
+   "ms": 300
   },
   "noaa_kp_forecast": {
    "ok": true,
-   "ms": 116
+   "ms": 247
   },
   "noaa_goes_flux": {
    "ok": true,
-   "ms": 120
-  },
-  "usgs": {
-   "ok": true,
-   "ms": 191
+   "ms": 253
   },
   "noaa_mag": {
    "ok": true,
-   "ms": 26
-  },
-  "noaa_wind": {
-   "ok": true,
-   "ms": 39
+   "ms": 31
   },
   "open_meteo": {
    "ok": true,
-   "ms": 402
+   "ms": 327
+  },
+  "usgs": {
+   "ok": true,
+   "ms": 379
   },
   "om_daily": {
    "ok": true,
-   "ms": 40
+   "ms": 236
   },
   "om_pressure": {
    "ok": true,
-   "ms": 33
+   "ms": 18
   },
   "om_flood": {
    "ok": true,
-   "ms": 564
+   "ms": 386
   },
   "hungaromet": {
    "ok": true,
-   "ms": 6531
+   "ms": 3115
   },
   "om_models": {
    "ok": true,
-   "ms": 180
+   "ms": 22
   },
   "om_models_15811": {
    "ok": true,
-   "ms": 38
+   "ms": 20
   },
   "geosphere": {
    "ok": true,
-   "ms": 3127
+   "ms": 4660
   }
  },
  "current": {
-  "kp": 1,
+  "kp": 0.67,
   "kpMax24": 2.67,
-  "flux": 2.4423664513051335e-7,
-  "flare": "B2.4",
-  "speed": 371,
-  "bz": 3.1689999999999996,
-  "tmin12": 0.7,
-  "gust12": 41.8,
-  "dp3": -2.7999999999999545,
-  "pressure": 1016.8
+  "flux": 2.5108406020990515e-7,
+  "flare": "B2.5",
+  "speed": 358.1,
+  "bz": -1.363,
+  "tmin12": 9,
+  "gust12": 40.3,
+  "dp3": -1,
+  "pressure": 1011.9
  },
  "csi": {
-  "t": "2026-12-18T07:18:47.741Z",
-  "csi": 0.27,
+  "t": "2026-12-18T14:02:14.977Z",
+  "csi": 0.33,
   "comp": {
    "p1": 0,
    "p2": 0,
-   "p3": 0.801,
+   "p3": 1.198,
    "p4": 0,
    "p5": 1
   }
  },
  "score": {
-  "records": 15,
+  "records": 16,
   "verified": 628,
   "since": "2026-10-30T16"
  },
  "rules": {
-  "active": [
-   "roadIce"
-  ],
+  "active": [],
   "stats": {
    "roadIce": {
-    "n": 60,
-    "hit": 49
+    "n": 63,
+    "hit": 52
    },
    "riverGust": {
     "n": 1,
@@ -110,7 +108,7 @@
  },
  "scoreObs": {
   "records": 5,
-  "verified": 613,
+  "verified": 614,
   "since": "2026-10-30T19"
  },
  "obs": {
@@ -122,7 +120,7 @@
    "elev": 227,
    "distKm": 17.745291119911155
   },
-  "last": "2026-12-18T06",
+  "last": "2026-12-18T13",
   "rows": 96,
   "via": "SYNOP órás fájl",
   "stale": false,
@@ -137,7 +135,7 @@
  "history": {
   "rows": 336,
   "withCsi": 286,
-  "since": "2026-11-15T05:15Z"
+  "since": "2026-11-15T06:08Z"
  },
  "recent": [
   {
@@ -266,7 +264,7 @@
    "elev": 215,
    "distKm": 22.84307300494139
   },
-  "last": "2026-12-18T07",
+  "last": "2026-12-18T14",
   "rows": 96,
   "via": "GeoSphere TAWES 10 perces",
   "stale": false,
