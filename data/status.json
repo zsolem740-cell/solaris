@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:33:58.787Z",
+ "updated": "2026-12-19T20:29:00.374Z",
  "ok": true,
  "place": "Körmend",
  "notify": {
@@ -10,51 +10,51 @@
  "sources": {
   "noaa_mag": {
    "ok": true,
-   "ms": 42
-  },
-  "noaa_wind": {
-   "ok": true,
-   "ms": 76
-  },
-  "noaa_kp": {
-   "ok": true,
-   "ms": 326
+   "ms": 57
   },
   "noaa_kp_forecast": {
    "ok": true,
-   "ms": 283
+   "ms": 185
+  },
+  "noaa_kp": {
+   "ok": true,
+   "ms": 230
   },
   "noaa_goes_flux": {
    "ok": true,
-   "ms": 287
+   "ms": 188
   },
-  "open_meteo": {
+  "noaa_wind": {
    "ok": true,
-   "ms": 377
+   "ms": 44
   },
   "usgs": {
    "ok": true,
-   "ms": 379
+   "ms": 350
+  },
+  "open_meteo": {
+   "ok": true,
+   "ms": 369
   },
   "om_daily": {
    "ok": true,
-   "ms": 23
+   "ms": 25
   },
   "om_pressure": {
    "ok": true,
-   "ms": 21
+   "ms": 20
   },
   "om_flood": {
    "ok": true,
-   "ms": 418
+   "ms": 397
   },
   "hungaromet": {
    "ok": true,
-   "ms": 2592
+   "ms": 3698
   },
   "om_models": {
    "ok": true,
-   "ms": 21
+   "ms": 213
   },
   "om_models_15811": {
    "ok": true,
@@ -62,34 +62,34 @@
   },
   "geosphere": {
    "ok": true,
-   "ms": 2509
+   "ms": 2095
   }
  },
  "current": {
-  "kp": 0.67,
-  "kpMax24": 4.33,
-  "flux": 1.0508158965194525e-7,
+  "kp": 1,
+  "kpMax24": 4.67,
+  "flux": 1.0524900773134505e-7,
   "flare": "B1.1",
-  "speed": 312.6,
-  "bz": -1.066,
-  "tmin12": 8.5,
-  "gust12": 36.7,
-  "dp3": -1,
-  "pressure": 1004.2
+  "speed": 294.1,
+  "bz": -2.618,
+  "tmin12": 7.8,
+  "gust12": 38.2,
+  "dp3": -1.1999999999999318,
+  "pressure": 1003.9
  },
  "csi": {
-  "t": "2026-12-19T17:33:58.787Z",
-  "csi": 0.397,
+  "t": "2026-12-19T20:29:00.374Z",
+  "csi": 0.398,
   "comp": {
    "p1": 0,
    "p2": 0,
-   "p3": 1.648,
+   "p3": 1.65,
    "p4": 0,
    "p5": 1
   }
  },
  "score": {
-  "records": 20,
+  "records": 21,
   "verified": 630,
   "since": "2026-10-30T16"
  },
@@ -108,7 +108,7 @@
  },
  "scoreObs": {
   "records": 6,
-  "verified": 619,
+  "verified": 620,
   "since": "2026-10-30T19"
  },
  "obs": {
@@ -120,7 +120,7 @@
    "elev": 227,
    "distKm": 17.745291119911155
   },
-  "last": "2026-12-19T17",
+  "last": "2026-12-19T20",
   "rows": 96,
   "via": "SYNOP órás fájl",
   "stale": false,
@@ -135,7 +135,7 @@
  "history": {
   "rows": 336,
   "withCsi": 287,
-  "since": "2026-11-15T12:14Z"
+  "since": "2026-11-15T13:15Z"
  },
  "recent": [
   {
@@ -264,7 +264,7 @@
    "elev": 215,
    "distKm": 22.84307300494139
   },
-  "last": "2026-12-19T17",
+  "last": "2026-12-19T20",
   "rows": 96,
   "via": "GeoSphere TAWES 10 perces",
   "stale": false,

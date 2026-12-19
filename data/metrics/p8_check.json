@@ -1,11 +1,11 @@
 {
- "timestamp": 1797701650,
+ "timestamp": 1797712149,
  "spec": "P8 v1.2",
  "summary": {
   "checked": 4,
   "errors": 0,
   "deviations": 0,
-  "warnings": 2
+  "warnings": 0
  },
  "modules": {
   "M1": {
@@ -15,9 +15,7 @@
    "kind": "physical",
    "errors": [],
    "deviations": [],
-   "warnings": [
-    "a csomag 4.5 órás (> 3)"
-   ]
+   "warnings": []
   },
   "M3": {
    "available": true,
@@ -26,9 +24,7 @@
    "kind": "physical",
    "errors": [],
    "deviations": [],
-   "warnings": [
-    "a csomag 4.5 órás (> 3)"
-   ]
+   "warnings": []
   },
   "M7": {
    "available": true,
