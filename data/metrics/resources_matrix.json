@@ -2,12 +2,12 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1797632948,
+  "timestamp": 1797644195,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
   "status": "NOMINAL",
-  "stationarity_G": 1,
+  "stationarity_G": 0.966,
   "noise_S": 0,
   "validity_V": 1,
   "atm_score": 0
@@ -32,11 +32,11 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.424,
-    "valid_at": "2026-12-18T23:00:00.000Z",
-    "lag_h": -1,
-    "percentile": 0.352,
-    "g": 1,
+    "value": 0.401,
+    "valid_at": "2026-12-19T23:00:00.000Z",
+    "lag_h": -21,
+    "percentile": 0.087,
+    "g": 0.887,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
    "soil_rootzone": {
@@ -44,10 +44,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.433,
-    "valid_at": "2026-12-18T23:00:00.000Z",
-    "lag_h": -1,
-    "percentile": 0.49,
+    "value": 0.428,
+    "valid_at": "2026-12-19T23:00:00.000Z",
+    "lag_h": -21,
+    "percentile": 0.414,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
@@ -68,12 +68,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-26T06:17:02.857Z",
-    "hour": "2026-11-26T06",
-    "G": 0.702,
-    "V": 1
-   },
    {
     "t": "2026-11-26T07:45:09.371Z",
     "hour": "2026-11-26T07",
@@ -643,19 +637,15 @@
     "hour": "2026-12-18T22",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-19T01:36:35.321Z",
+    "hour": "2026-12-19T01",
+    "G": 0.966,
+    "V": 1
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-19",
-    "n": 23,
-    "v_sum": 23,
-    "n_g": 23,
-    "g_sum": 10.9,
-    "G_min": 0.331,
-    "G_avg": 0.474,
-    "V_avg": 1
-   },
    {
     "date": "2026-11-20",
     "n": 23,
@@ -945,6 +935,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.84
+   },
+   {
+    "date": "2026-12-19",
+    "n": 1,
+    "v_sum": 1,
+    "n_g": 1,
+    "g_sum": 0.966,
+    "G_min": 0.966,
+    "G_avg": 0.966,
+    "V_avg": 1
    }
   ],
   "monthly_12m": [
@@ -960,13 +960,13 @@
    },
    {
     "month": "2026-12",
-    "n": 40,
-    "v_sum": 26.4,
-    "n_g": 40,
-    "g_sum": 39.67,
+    "n": 41,
+    "v_sum": 27.4,
+    "n_g": 41,
+    "g_sum": 40.636,
     "G_min": 0.67,
-    "G_avg": 0.992,
-    "V_avg": 0.66
+    "G_avg": 0.991,
+    "V_avg": 0.668
    }
   ]
  },
