@@ -2,12 +2,12 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1797644195,
+  "timestamp": 1797663304,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
   "status": "NOMINAL",
-  "stationarity_G": 0.966,
+  "stationarity_G": 1,
   "noise_S": 0,
   "validity_V": 1,
   "atm_score": 0
@@ -32,11 +32,11 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.401,
+    "value": 0.404,
     "valid_at": "2026-12-19T23:00:00.000Z",
-    "lag_h": -21,
-    "percentile": 0.087,
-    "g": 0.887,
+    "lag_h": -16,
+    "percentile": 0.103,
+    "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
    "soil_rootzone": {
@@ -44,10 +44,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.428,
+    "value": 0.429,
     "valid_at": "2026-12-19T23:00:00.000Z",
-    "lag_h": -21,
-    "percentile": 0.414,
+    "lag_h": -16,
+    "percentile": 0.429,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
@@ -68,12 +68,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-26T07:45:09.371Z",
-    "hour": "2026-11-26T07",
-    "G": 0.662,
-    "V": 1
-   },
    {
     "t": "2026-11-26T08:49:53.427Z",
     "hour": "2026-11-26T08",
@@ -643,6 +637,12 @@
     "hour": "2026-12-19T01",
     "G": 0.966,
     "V": 1
+   },
+   {
+    "t": "2026-12-19T06:55:04.160Z",
+    "hour": "2026-12-19T06",
+    "G": 1,
+    "V": 1
    }
   ],
   "daily_30d": [
@@ -938,12 +938,12 @@
    },
    {
     "date": "2026-12-19",
-    "n": 1,
-    "v_sum": 1,
-    "n_g": 1,
-    "g_sum": 0.966,
+    "n": 2,
+    "v_sum": 2,
+    "n_g": 2,
+    "g_sum": 1.966,
     "G_min": 0.966,
-    "G_avg": 0.966,
+    "G_avg": 0.983,
     "V_avg": 1
    }
   ],
@@ -960,13 +960,13 @@
    },
    {
     "month": "2026-12",
-    "n": 41,
-    "v_sum": 27.4,
-    "n_g": 41,
-    "g_sum": 40.636,
+    "n": 42,
+    "v_sum": 28.4,
+    "n_g": 42,
+    "g_sum": 41.636,
     "G_min": 0.67,
     "G_avg": 0.991,
-    "V_avg": 0.668
+    "V_avg": 0.676
    }
   ]
  },
