@@ -2,12 +2,12 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1797722679,
+  "timestamp": 1797733016,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
   "status": "NOMINAL",
-  "stationarity_G": 0.928,
+  "stationarity_G": 0.83,
   "noise_S": 0,
   "validity_V": 1,
   "atm_score": 0
@@ -23,7 +23,7 @@
     "value": 0,
     "hours_valid": 24,
     "station": "GUESSING (23 km)",
-    "percentile": 0.288,
+    "percentile": 0.274,
     "g": 1,
     "basis": "klimatológiai percentilis, felső farok (P90 fölött csökken)"
    },
@@ -35,8 +35,8 @@
     "value": 0.399,
     "valid_at": "2026-12-19T23:00:00.000Z",
     "lag_h": 0,
-    "percentile": 0.073,
-    "g": 0.76,
+    "percentile": 0.036,
+    "g": 0.433,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
    "soil_rootzone": {
@@ -47,33 +47,30 @@
     "value": 0.429,
     "valid_at": "2026-12-19T23:00:00.000Z",
     "lag_h": 0,
-    "percentile": 0.429,
+    "percentile": 0.372,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
   },
   "coverage": "3/3",
-  "flags": [],
+  "flags": [
+   "soil_surface_dry"
+  ],
   "v_min": 0.5,
   "weights_basis": "szakértői becslés",
   "climatology": {
    "period": "1991–2020",
    "window_days": 10,
    "source": "ERA5-Land (Open-Meteo archívum)",
-   "soil_built": "2026-12-12T08:42:12.900Z",
-   "precip_built": "2026-12-12T08:42:12.900Z"
+   "soil_built": "2026-12-20T02:16:56.725Z",
+   "precip_built": "2026-12-20T02:16:56.725Z"
   },
   "notes": [
    "A talajnedvesség reanalízis-elemzés (ERA5-Land), nem mérés, és néhány napos késéssel érkezik.",
-   "A csatornák súlyai szakértői becslések."
+   "A csatornák súlyai szakértői becslések.",
+   "Talajnedvesség lekérdezési hiba: fetch failed"
   ],
   "live_24h": [
-   {
-    "t": "2026-11-26T12:51:28.001Z",
-    "hour": "2026-11-26T12",
-    "G": 0.544,
-    "V": 1
-   },
    {
     "t": "2026-11-26T14:03:25.988Z",
     "hour": "2026-11-26T14",
@@ -643,19 +640,15 @@
     "hour": "2026-12-19T23",
     "G": 0.928,
     "V": 1
+   },
+   {
+    "t": "2026-12-20T02:16:56.725Z",
+    "hour": "2026-12-20T02",
+    "G": 0.83,
+    "V": 1
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-20",
-    "n": 23,
-    "v_sum": 23,
-    "n_g": 23,
-    "g_sum": 14.514,
-    "G_min": 0.558,
-    "G_avg": 0.631,
-    "V_avg": 1
-   },
    {
     "date": "2026-11-21",
     "n": 23,
@@ -945,6 +938,16 @@
     "G_min": 0.644,
     "G_avg": 0.875,
     "V_avg": 0.933
+   },
+   {
+    "date": "2026-12-20",
+    "n": 1,
+    "v_sum": 1,
+    "n_g": 1,
+    "g_sum": 0.83,
+    "G_min": 0.83,
+    "G_avg": 0.83,
+    "V_avg": 1
    }
   ],
   "monthly_12m": [
@@ -960,13 +963,13 @@
    },
    {
     "month": "2026-12",
-    "n": 46,
-    "v_sum": 32,
-    "n_g": 46,
-    "g_sum": 44.922,
+    "n": 47,
+    "v_sum": 33,
+    "n_g": 47,
+    "g_sum": 45.752,
     "G_min": 0.644,
-    "G_avg": 0.977,
-    "V_avg": 0.696
+    "G_avg": 0.973,
+    "V_avg": 0.702
    }
   ]
  },
