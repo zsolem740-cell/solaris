@@ -2,15 +2,15 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1797777654,
+  "timestamp": 1797792902,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
   "status": "NOMINAL",
-  "stationarity_G": 0.6,
-  "noise_S": 0.4,
-  "validity_V": 0.6,
-  "atm_score": 0.096
+  "stationarity_G": 0.76,
+  "noise_S": 0,
+  "validity_V": 1,
+  "atm_score": 0
  },
  "dynamic_payload": {
   "place": "Körmend",
@@ -20,22 +20,21 @@
     "type": "measured",
     "source": "GeoSphere Austria TAWES (órás sorok a data/obs_at.json-ból)",
     "unit": "mm/24 h",
-    "value": null,
-    "hours_valid": null,
-    "station": null,
-    "percentile": null,
-    "g": null,
-    "basis": "klimatológiai percentilis, felső farok (P90 fölött csökken)",
-    "note": "a Güssing-adat elavult (> 6 óra)"
+    "value": 0.4,
+    "hours_valid": 24,
+    "station": "GUESSING (23 km)",
+    "percentile": 0.667,
+    "g": 1,
+    "basis": "klimatológiai percentilis, felső farok (P90 fölött csökken)"
    },
    "soil_surface": {
     "label": "Talajnedvesség 0–7 cm",
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.383,
+    "value": 0.384,
     "valid_at": "2026-12-20T23:00:00.000Z",
-    "lag_h": -8,
+    "lag_h": -4,
     "percentile": 0.006,
     "g": 0.2,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
@@ -45,15 +44,15 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.416,
+    "value": 0.421,
     "valid_at": "2026-12-20T23:00:00.000Z",
-    "lag_h": -8,
-    "percentile": 0.239,
+    "lag_h": -4,
+    "percentile": 0.281,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
   },
-  "coverage": "2/3",
+  "coverage": "3/3",
   "flags": [
    "soil_surface_dry"
   ],
@@ -71,12 +70,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-26T16:02:34.892Z",
-    "hour": "2026-11-26T16",
-    "G": 0.536,
-    "V": 1
-   },
    {
     "t": "2026-11-26T17:08:34.765Z",
     "hour": "2026-11-26T17",
@@ -646,6 +639,12 @@
     "hour": "2026-12-20T14",
     "G": 0.6,
     "V": 0.6
+   },
+   {
+    "t": "2026-12-20T18:55:02.993Z",
+    "hour": "2026-12-20T18",
+    "G": 0.76,
+    "V": 1
    }
   ],
   "daily_30d": [
@@ -941,13 +940,13 @@
    },
    {
     "date": "2026-12-20",
-    "n": 3,
-    "v_sum": 2.2,
-    "n_g": 3,
-    "g_sum": 2.43,
+    "n": 4,
+    "v_sum": 3.2,
+    "n_g": 4,
+    "g_sum": 3.19,
     "G_min": 0.6,
-    "G_avg": 0.81,
-    "V_avg": 0.733
+    "G_avg": 0.797,
+    "V_avg": 0.8
    }
   ],
   "monthly_12m": [
@@ -963,13 +962,13 @@
    },
    {
     "month": "2026-12",
-    "n": 49,
-    "v_sum": 34.2,
-    "n_g": 49,
-    "g_sum": 47.352,
+    "n": 50,
+    "v_sum": 35.2,
+    "n_g": 50,
+    "g_sum": 48.112,
     "G_min": 0.6,
-    "G_avg": 0.966,
-    "V_avg": 0.698
+    "G_avg": 0.962,
+    "V_avg": 0.704
    }
   ]
  },
