@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1797837883,
+  "timestamp": 1797872903,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -33,10 +33,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.419,
+    "value": 0.418,
     "valid_at": "2026-12-21T23:00:00.000Z",
-    "lag_h": -16,
-    "percentile": 0.254,
+    "lag_h": -6,
+    "percentile": 0.249,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
@@ -45,10 +45,10 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.411,
+    "value": 0.407,
     "valid_at": "2026-12-21T23:00:00.000Z",
-    "lag_h": -16,
-    "percentile": 0.153,
+    "lag_h": -6,
+    "percentile": 0.115,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
@@ -69,12 +69,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-26T20:28:28.800Z",
-    "hour": "2026-11-26T20",
-    "G": 0.5,
-    "V": 1
-   },
    {
     "t": "2026-11-26T21:25:47.031Z",
     "hour": "2026-11-26T21",
@@ -644,6 +638,12 @@
     "hour": "2026-12-21T07",
     "G": 1,
     "V": 0.6
+   },
+   {
+    "t": "2026-12-21T17:08:23.548Z",
+    "hour": "2026-12-21T17",
+    "G": 1,
+    "V": 0.6
    }
   ],
   "daily_30d": [
@@ -939,13 +939,13 @@
    },
    {
     "date": "2026-12-21",
-    "n": 2,
-    "v_sum": 1.6,
-    "n_g": 2,
-    "g_sum": 2,
+    "n": 3,
+    "v_sum": 2.2,
+    "n_g": 3,
+    "g_sum": 3,
     "G_min": 1,
     "G_avg": 1,
-    "V_avg": 0.8
+    "V_avg": 0.733
    }
   ],
   "monthly_12m": [
@@ -961,13 +961,13 @@
    },
    {
     "month": "2026-12",
-    "n": 53,
-    "v_sum": 37.8,
-    "n_g": 53,
-    "g_sum": 50.872,
+    "n": 54,
+    "v_sum": 38.4,
+    "n_g": 54,
+    "g_sum": 51.872,
     "G_min": 0.6,
-    "G_avg": 0.96,
-    "V_avg": 0.713
+    "G_avg": 0.961,
+    "V_avg": 0.711
    }
   ]
  },
