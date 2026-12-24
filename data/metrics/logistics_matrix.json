@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M3_LOGISTICS",
   "version": "1.1.0",
-  "timestamp": 1798064199,
+  "timestamp": 1798080351,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -14,23 +14,6 @@
  },
  "dynamic_payload": {
   "live_24h": [
-   {
-    "t": "2026-11-27T07:47:27.610Z",
-    "hour": "2026-11-27T07",
-    "G": 1,
-    "V": 0.8,
-    "ch": {
-     "rhine_kaub": {
-      "cm": 198,
-      "g": 1
-     },
-     "danube_passau": {
-      "cm": 420,
-      "g": 1
-     },
-     "border_hu": null
-    }
-   },
    {
     "t": "2026-11-27T08:50:29.138Z",
     "hour": "2026-11-27T08",
@@ -1645,19 +1628,26 @@
      },
      "border_hu": null
     }
+   },
+   {
+    "t": "2026-12-24T02:45:51.029Z",
+    "hour": "2026-12-24T02",
+    "G": 1,
+    "V": 0.8,
+    "ch": {
+     "rhine_kaub": {
+      "cm": 146,
+      "g": 1
+     },
+     "danube_passau": {
+      "cm": 420,
+      "g": 1
+     },
+     "border_hu": null
+    }
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-24",
-    "n": 23,
-    "v_sum": 18.4,
-    "n_g": 23,
-    "g_sum": 23,
-    "G_min": 1,
-    "G_avg": 1,
-    "V_avg": 0.8
-   },
    {
     "date": "2026-11-25",
     "n": 22,
@@ -1947,6 +1937,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.8
+   },
+   {
+    "date": "2026-12-24",
+    "n": 1,
+    "v_sum": 0.8,
+    "n_g": 1,
+    "g_sum": 1,
+    "G_min": 1,
+    "G_avg": 1,
+    "V_avg": 0.8
    }
   ],
   "monthly_12m": [
@@ -1962,10 +1962,10 @@
    },
    {
     "month": "2026-12",
-    "n": 63,
-    "v_sum": 50.4,
-    "n_g": 63,
-    "g_sum": 62.237,
+    "n": 64,
+    "v_sum": 51.2,
+    "n_g": 64,
+    "g_sum": 63.237,
     "G_min": 0.895,
     "G_avg": 0.988,
     "V_avg": 0.8
@@ -1975,8 +1975,8 @@
    "rhine_kaub": {
     "label": "Rajna · Kaub",
     "station": "KAUB",
-    "cm": 147,
-    "measured_at": "2026-12-23T23:15:00+01:00",
+    "cm": 146,
+    "measured_at": "2026-12-24T03:30:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 640,
@@ -2002,8 +2002,8 @@
    "danube_passau": {
     "label": "Duna · Passau (Németország)",
     "station": "PASSAU DONAU",
-    "cm": 431,
-    "measured_at": "2026-12-23T23:15:00+01:00",
+    "cm": 420,
+    "measured_at": "2026-12-24T03:30:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 780,
