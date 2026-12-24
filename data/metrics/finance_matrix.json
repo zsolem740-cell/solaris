@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M5_FINANCE",
   "version": "1.0.0",
-  "timestamp": 1798104574,
+  "timestamp": 1798130875,
   "p8_signature": "OFFICIAL_RATES"
  },
  "core_metrics": {
@@ -51,13 +51,13 @@
     "type": "official",
     "source": "EKB adatportál, EXR/D.USD.EUR.SP00.A (hivatalos referencia-árfolyam)",
     "unit": "USD/EUR",
-    "value": 1.0678,
-    "prev": 1.069,
-    "date": "2026-12-23",
-    "prev_date": "2026-12-22",
-    "age_days": 1,
-    "chg_pct": -0.112,
-    "percentile": 0.252,
+    "value": 1.0695,
+    "prev": 1.0678,
+    "date": "2026-12-24",
+    "prev_date": "2026-12-23",
+    "age_days": 0,
+    "chg_pct": 0.159,
+    "percentile": 0.334,
     "baseline_n": 1268,
     "g": 1,
     "note": null
@@ -112,12 +112,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-27T09:50:49.557Z",
-    "hour": "2026-11-27T09",
-    "G": 1,
-    "V": 1
-   },
    {
     "t": "2026-11-27T10:40:28.009Z",
     "hour": "2026-11-27T10",
@@ -687,6 +681,12 @@
     "hour": "2026-12-24T09",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-24T16:47:55.569Z",
+    "hour": "2026-12-24T16",
+    "G": 1,
+    "V": 1
    }
   ],
   "daily_30d": [
@@ -982,10 +982,10 @@
    },
    {
     "date": "2026-12-24",
-    "n": 2,
-    "v_sum": 2,
-    "n_g": 2,
-    "g_sum": 2,
+    "n": 3,
+    "v_sum": 3,
+    "n_g": 3,
+    "g_sum": 3,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 1
@@ -1004,13 +1004,13 @@
    },
    {
     "month": "2026-12",
-    "n": 65,
-    "v_sum": 63,
-    "n_g": 65,
-    "g_sum": 65,
+    "n": 66,
+    "v_sum": 64,
+    "n_g": 66,
+    "g_sum": 66,
     "G_min": 1,
     "G_avg": 1,
-    "V_avg": 0.969
+    "V_avg": 0.97
    }
   ]
  },
