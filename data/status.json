@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-25T21:30:32.605Z",
+ "updated": "2026-12-26T01:37:29.539Z",
  "ok": true,
  "place": "Körmend",
  "notify": {
   "configured": true,
-  "attempted": 0,
-  "sent": 0
+  "attempted": 1,
+  "sent": 1
  },
  "sources": {
   "noaa_mag": {
    "ok": true,
-   "ms": 34
-  },
-  "noaa_wind": {
-   "ok": true,
-   "ms": 56
+   "ms": 30
   },
   "noaa_kp": {
    "ok": true,
-   "ms": 292
-  },
-  "noaa_kp_forecast": {
-   "ok": true,
-   "ms": 246
+   "ms": 215
   },
   "noaa_goes_flux": {
    "ok": true,
-   "ms": 250
+   "ms": 168
+  },
+  "noaa_wind": {
+   "ok": true,
+   "ms": 29
   },
   "open_meteo": {
    "ok": true,
-   "ms": 301
+   "ms": 234
+  },
+  "noaa_kp_forecast": {
+   "ok": true,
+   "ms": 238
   },
   "usgs": {
    "ok": true,
-   "ms": 601
+   "ms": 335
   },
   "om_daily": {
    "ok": true,
@@ -42,15 +42,15 @@
   },
   "om_pressure": {
    "ok": true,
-   "ms": 22
+   "ms": 21
   },
   "om_flood": {
    "ok": true,
-   "ms": 385
+   "ms": 392
   },
   "hungaromet": {
    "ok": true,
-   "ms": 1766
+   "ms": 1709
   },
   "om_models": {
    "ok": true,
@@ -58,7 +58,7 @@
   },
   "om_era5": {
    "ok": true,
-   "ms": 388
+   "ms": 455
   },
   "om_models_15811": {
    "ok": true,
@@ -66,35 +66,35 @@
   },
   "geosphere": {
    "ok": true,
-   "ms": 2108
+   "ms": 1855
   }
  },
  "current": {
-  "kp": 2.33,
-  "kpMax24": 4.67,
-  "flux": 5.853762559127063e-7,
-  "flare": "B5.9",
-  "speed": 630.7,
-  "bz": 0.702,
+  "kp": 3,
+  "kpMax24": 4,
+  "flux": 4.737760548323422e-7,
+  "flare": "B4.7",
+  "speed": 660.4,
+  "bz": 0.5799999999999998,
   "tmin12": 0.4,
-  "gust12": 15.1,
-  "dp3": 0.40000000000009095,
-  "pressure": 1028.9
+  "gust12": 11.2,
+  "dp3": -2,
+  "pressure": 1031.5
  },
  "csi": {
-  "t": "2026-12-25T21:30:32.605Z",
-  "csi": 0.38,
+  "t": "2026-12-26T01:37:29.539Z",
+  "csi": 0.412,
   "comp": {
    "p1": 0,
    "p2": 0,
-   "p3": 1.53,
+   "p3": 1.747,
    "p4": 0,
    "p5": 1
   }
  },
  "score": {
-  "records": 32,
-  "verified": 645,
+  "records": 31,
+  "verified": 647,
   "since": "2026-10-30T16"
  },
  "rules": {
@@ -114,7 +114,7 @@
  },
  "scoreObs": {
   "records": 5,
-  "verified": 647,
+  "verified": 648,
   "since": "2026-10-30T19"
  },
  "obs": {
@@ -126,7 +126,7 @@
    "elev": 227,
    "distKm": 17.745291119911155
   },
-  "last": "2026-12-25T21",
+  "last": "2026-12-26T01",
   "rows": 96,
   "via": "SYNOP órás fájl",
   "stale": false,
@@ -141,9 +141,14 @@
  "history": {
   "rows": 336,
   "withCsi": 290,
-  "since": "2026-11-16T22:32Z"
+  "since": "2026-11-16T23:18Z"
  },
  "recent": [
+  {
+   "t": "2026-12-26T01:37:29.539Z",
+   "key": "roadIce",
+   "title": "Fekete jég veszély"
+  },
   {
    "t": "2026-12-25T16:27:20.687Z",
    "key": "roadIce",
@@ -238,11 +243,6 @@
    "t": "2026-12-17T06:30:58.751Z",
    "key": "digest",
    "title": "Reggeli összefoglaló · Körmend"
-  },
-  {
-   "t": "2026-12-17T00:33:51.498Z",
-   "key": "frost",
-   "title": "Fagyveszély: -4.1 °C"
   }
  ],
  "thresholds": {
@@ -270,7 +270,7 @@
    "elev": 215,
    "distKm": 22.84307300494139
   },
-  "last": "2026-12-25T21",
+  "last": "2026-12-26T01",
   "rows": 96,
   "via": "GeoSphere TAWES 10 perces",
   "stale": false,
