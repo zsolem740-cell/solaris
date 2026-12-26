@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M3_LOGISTICS",
   "version": "1.1.0",
-  "timestamp": 1798311799,
+  "timestamp": 1798325023,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -14,23 +14,6 @@
  },
  "dynamic_payload": {
   "live_24h": [
-   {
-    "t": "2026-11-27T21:56:10.938Z",
-    "hour": "2026-11-27T21",
-    "G": 1,
-    "V": 0.8,
-    "ch": {
-     "rhine_kaub": {
-      "cm": 187,
-      "g": 1
-     },
-     "danube_passau": {
-      "cm": 411,
-      "g": 1
-     },
-     "border_hu": null
-    }
-   },
    {
     "t": "2026-11-27T22:57:19.467Z",
     "hour": "2026-11-27T22",
@@ -1645,6 +1628,23 @@
      },
      "border_hu": null
     }
+   },
+   {
+    "t": "2026-12-26T22:43:43.197Z",
+    "hour": "2026-12-26T22",
+    "G": 1,
+    "V": 0.8,
+    "ch": {
+     "rhine_kaub": {
+      "cm": 140,
+      "g": 1
+     },
+     "danube_passau": {
+      "cm": 573,
+      "g": 1
+     },
+     "border_hu": null
+    }
    }
   ],
   "daily_30d": [
@@ -1940,10 +1940,10 @@
    },
    {
     "date": "2026-12-26",
-    "n": 4,
-    "v_sum": 3.2,
-    "n_g": 4,
-    "g_sum": 4,
+    "n": 5,
+    "v_sum": 4,
+    "n_g": 5,
+    "g_sum": 5,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.8
@@ -1962,10 +1962,10 @@
    },
    {
     "month": "2026-12",
-    "n": 75,
-    "v_sum": 60,
-    "n_g": 75,
-    "g_sum": 74.237,
+    "n": 76,
+    "v_sum": 60.8,
+    "n_g": 76,
+    "g_sum": 75.237,
     "G_min": 0.895,
     "G_avg": 0.99,
     "V_avg": 0.8
@@ -1976,7 +1976,7 @@
     "label": "Rajna · Kaub",
     "station": "KAUB",
     "cm": 140,
-    "measured_at": "2026-12-26T20:00:00+01:00",
+    "measured_at": "2026-12-26T23:30:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 640,
@@ -2002,8 +2002,8 @@
    "danube_passau": {
     "label": "Duna · Passau (Németország)",
     "station": "PASSAU DONAU",
-    "cm": 577,
-    "measured_at": "2026-12-26T20:00:00+01:00",
+    "cm": 573,
+    "measured_at": "2026-12-26T23:30:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 780,
