@@ -2,15 +2,15 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1798415997,
+  "timestamp": 1798437543,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
   "status": "NOMINAL",
   "stationarity_G": 1,
-  "noise_S": 0,
-  "validity_V": 1,
-  "atm_score": 0
+  "noise_S": 0.4,
+  "validity_V": 0.6,
+  "atm_score": 0.16
  },
  "dynamic_payload": {
   "place": "Körmend",
@@ -20,22 +20,23 @@
     "type": "measured",
     "source": "GeoSphere Austria TAWES (órás sorok a data/obs_at.json-ból)",
     "unit": "mm/24 h",
-    "value": 0,
-    "hours_valid": 24,
-    "station": "GUESSING (23 km)",
-    "percentile": 0.274,
-    "g": 1,
-    "basis": "klimatológiai percentilis, felső farok (P90 fölött csökken)"
+    "value": null,
+    "hours_valid": null,
+    "station": null,
+    "percentile": null,
+    "g": null,
+    "basis": "klimatológiai percentilis, felső farok (P90 fölött csökken)",
+    "note": "a Güssing-adat elavult (> 6 óra)"
    },
    "soil_surface": {
     "label": "Talajnedvesség 0–7 cm",
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.436,
-    "valid_at": "2026-12-27T23:00:00.000Z",
-    "lag_h": 1,
-    "percentile": 0.476,
+    "value": 0.426,
+    "valid_at": "2026-12-28T23:00:00.000Z",
+    "lag_h": -17,
+    "percentile": 0.31,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
@@ -44,15 +45,15 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.428,
-    "valid_at": "2026-12-27T23:00:00.000Z",
-    "lag_h": 1,
-    "percentile": 0.354,
+    "value": 0.425,
+    "valid_at": "2026-12-28T23:00:00.000Z",
+    "lag_h": -17,
+    "percentile": 0.267,
     "g": 1,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
   },
-  "coverage": "3/3",
+  "coverage": "2/3",
   "flags": [],
   "v_min": 0.5,
   "weights_basis": "szakértői becslés",
@@ -60,20 +61,14 @@
    "period": "1991–2020",
    "window_days": 10,
    "source": "ERA5-Land (Open-Meteo archívum)",
-   "soil_built": "2026-12-20T02:16:56.725Z",
-   "precip_built": "2026-12-20T02:16:56.725Z"
+   "soil_built": "2026-12-28T05:59:03.949Z",
+   "precip_built": "2026-12-28T05:59:03.949Z"
   },
   "notes": [
    "A talajnedvesség reanalízis-elemzés (ERA5-Land), nem mérés, és néhány napos késéssel érkezik.",
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-28T04:35:18.035Z",
-    "hour": "2026-11-28T04",
-    "G": 1,
-    "V": 1
-   },
    {
     "t": "2026-11-28T05:32:45.324Z",
     "hour": "2026-11-28T05",
@@ -643,19 +638,15 @@
     "hour": "2026-12-27T23",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-28T05:59:03.949Z",
+    "hour": "2026-12-28T05",
+    "G": 1,
+    "V": 0.6
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-11-28",
-    "n": 12,
-    "v_sum": 11.6,
-    "n_g": 12,
-    "g_sum": 12,
-    "G_min": 1,
-    "G_avg": 1,
-    "V_avg": 0.967
-   },
    {
     "date": "2026-11-29",
     "n": 4,
@@ -945,6 +936,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.84
+   },
+   {
+    "date": "2026-12-28",
+    "n": 1,
+    "v_sum": 0.6,
+    "n_g": 1,
+    "g_sum": 1,
+    "G_min": 1,
+    "G_avg": 1,
+    "V_avg": 0.6
    }
   ],
   "monthly_12m": [
@@ -960,13 +961,13 @@
    },
    {
     "month": "2026-12",
-    "n": 81,
-    "v_sum": 59.4,
-    "n_g": 81,
-    "g_sum": 78.734,
+    "n": 82,
+    "v_sum": 60,
+    "n_g": 82,
+    "g_sum": 79.734,
     "G_min": 0.6,
     "G_avg": 0.972,
-    "V_avg": 0.733
+    "V_avg": 0.732
    }
   ]
  },
