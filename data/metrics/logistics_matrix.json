@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M3_LOGISTICS",
   "version": "1.1.0",
-  "timestamp": 1798437772,
+  "timestamp": 1798474683,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -14,23 +14,6 @@
  },
  "dynamic_payload": {
   "live_24h": [
-   {
-    "t": "2026-11-28T05:32:49.429Z",
-    "hour": "2026-11-28T05",
-    "G": 1,
-    "V": 0.8,
-    "ch": {
-     "rhine_kaub": {
-      "cm": 181,
-      "g": 1
-     },
-     "danube_passau": {
-      "cm": 409,
-      "g": 1
-     },
-     "border_hu": null
-    }
-   },
    {
     "t": "2026-11-28T06:32:02.344Z",
     "hour": "2026-11-28T06",
@@ -1645,6 +1628,23 @@
      },
      "border_hu": null
     }
+   },
+   {
+    "t": "2026-12-28T16:18:03.017Z",
+    "hour": "2026-12-28T16",
+    "G": 1,
+    "V": 0.8,
+    "ch": {
+     "rhine_kaub": {
+      "cm": 159,
+      "g": 1
+     },
+     "danube_passau": {
+      "cm": 513,
+      "g": 1
+     },
+     "border_hu": null
+    }
    }
   ],
   "daily_30d": [
@@ -1940,10 +1940,10 @@
    },
    {
     "date": "2026-12-28",
-    "n": 2,
-    "v_sum": 1.6,
-    "n_g": 2,
-    "g_sum": 2,
+    "n": 3,
+    "v_sum": 2.4,
+    "n_g": 3,
+    "g_sum": 3,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.8
@@ -1962,10 +1962,10 @@
    },
    {
     "month": "2026-12",
-    "n": 82,
-    "v_sum": 65.6,
-    "n_g": 82,
-    "g_sum": 81.237,
+    "n": 83,
+    "v_sum": 66.4,
+    "n_g": 83,
+    "g_sum": 82.237,
     "G_min": 0.895,
     "G_avg": 0.991,
     "V_avg": 0.8
@@ -1976,7 +1976,7 @@
     "label": "Rajna · Kaub",
     "station": "KAUB",
     "cm": 159,
-    "measured_at": "2026-12-28T07:00:00+01:00",
+    "measured_at": "2026-12-28T17:15:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 640,
@@ -2002,8 +2002,8 @@
    "danube_passau": {
     "label": "Duna · Passau (Németország)",
     "station": "PASSAU DONAU",
-    "cm": 532,
-    "measured_at": "2026-12-28T07:00:00+01:00",
+    "cm": 513,
+    "measured_at": "2026-12-28T17:15:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 780,
