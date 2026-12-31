@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M5_FINANCE",
   "version": "1.0.0",
-  "timestamp": 1798671361,
+  "timestamp": 1798688179,
   "p8_signature": "OFFICIAL_RATES"
  },
  "core_metrics": {
@@ -23,7 +23,7 @@
     "prev": 365.56,
     "date": "2026-12-30",
     "prev_date": "2026-12-29",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": -0.531,
     "percentile": 0.76,
     "baseline_n": 1239,
@@ -39,7 +39,7 @@
     "prev": 342.67,
     "date": "2026-12-30",
     "prev_date": "2026-12-29",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": 0.023,
     "percentile": 0.027,
     "baseline_n": 1239,
@@ -55,7 +55,7 @@
     "prev": 1.0662,
     "date": "2026-12-30",
     "prev_date": "2026-12-29",
-    "age_days": 0,
+    "age_days": 1,
     "chg_pct": -0.61,
     "percentile": 0.84,
     "baseline_n": 1268,
@@ -74,7 +74,7 @@
     "mrr": {
      "value": 2.9,
      "date": "2026-12-23",
-     "age_days": 7,
+     "age_days": 8,
      "last_change": {
       "date": "2026-12-23",
       "from": 2.65,
@@ -85,7 +85,7 @@
     "dfr": {
      "value": 2.75,
      "date": "2026-12-23",
-     "age_days": 7,
+     "age_days": 8,
      "last_change": {
       "date": "2026-12-23",
       "from": 2.5,
@@ -96,7 +96,7 @@
     "mlf": {
      "value": 3.15,
      "date": "2026-12-23",
-     "age_days": 7,
+     "age_days": 8,
      "last_change": {
       "date": "2026-12-23",
       "from": 2.9,
@@ -123,12 +123,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-11-29T07:54:41.233Z",
-    "hour": "2026-11-29T07",
-    "G": 1,
-    "V": 1
-   },
    {
     "t": "2026-11-29T16:53:55.674Z",
     "hour": "2026-11-29T16",
@@ -698,19 +692,15 @@
     "hour": "2026-12-30T22",
     "G": 1,
     "V": 1
+   },
+   {
+    "t": "2026-12-31T03:36:19.188Z",
+    "hour": "2026-12-31T03",
+    "G": 1,
+    "V": 1
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-12-01",
-    "n": 1,
-    "v_sum": 1,
-    "n_g": 1,
-    "g_sum": 1,
-    "G_min": 1,
-    "G_avg": 1,
-    "V_avg": 1
-   },
    {
     "date": "2026-12-02",
     "n": 1,
@@ -1000,6 +990,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 1
+   },
+   {
+    "date": "2026-12-31",
+    "n": 1,
+    "v_sum": 1,
+    "n_g": 1,
+    "g_sum": 1,
+    "G_min": 1,
+    "G_avg": 1,
+    "V_avg": 1
    }
   ],
   "monthly_12m": [
@@ -1015,10 +1015,10 @@
    },
    {
     "month": "2026-12",
-    "n": 91,
-    "v_sum": 89,
-    "n_g": 91,
-    "g_sum": 91,
+    "n": 92,
+    "v_sum": 90,
+    "n_g": 92,
+    "g_sum": 92,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.978
