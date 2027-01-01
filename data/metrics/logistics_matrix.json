@@ -2,7 +2,7 @@
  "header": {
   "module_id": "M3_LOGISTICS",
   "version": "1.1.0",
-  "timestamp": 1798787551,
+  "timestamp": 1798818838,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
@@ -14,23 +14,6 @@
  },
  "dynamic_payload": {
   "live_24h": [
-   {
-    "t": "2026-12-01T06:11:49.886Z",
-    "hour": "2026-12-01T06",
-    "G": 0.979,
-    "V": 0.8,
-    "ch": {
-     "rhine_kaub": {
-      "cm": 126,
-      "g": 1
-     },
-     "danube_passau": {
-      "cm": 401,
-      "g": 0.944
-     },
-     "border_hu": null
-    }
-   },
    {
     "t": "2026-12-02T02:59:06.344Z",
     "hour": "2026-12-02T02",
@@ -1645,6 +1628,23 @@
      },
      "border_hu": null
     }
+   },
+   {
+    "t": "2027-01-01T15:53:58.362Z",
+    "hour": "2027-01-01T15",
+    "G": 1,
+    "V": 0.8,
+    "ch": {
+     "rhine_kaub": {
+      "cm": 163,
+      "g": 1
+     },
+     "danube_passau": {
+      "cm": 466,
+      "g": 1
+     },
+     "border_hu": null
+    }
    }
   ],
   "daily_30d": [
@@ -1940,10 +1940,10 @@
    },
    {
     "date": "2027-01-01",
-    "n": 2,
-    "v_sum": 1.6,
-    "n_g": 2,
-    "g_sum": 2,
+    "n": 3,
+    "v_sum": 2.4,
+    "n_g": 3,
+    "g_sum": 3,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.8
@@ -1972,10 +1972,10 @@
    },
    {
     "month": "2027-01",
-    "n": 2,
-    "v_sum": 1.6,
-    "n_g": 2,
-    "g_sum": 2,
+    "n": 3,
+    "v_sum": 2.4,
+    "n_g": 3,
+    "g_sum": 3,
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.8
@@ -1986,7 +1986,7 @@
     "label": "Rajna · Kaub",
     "station": "KAUB",
     "cm": 163,
-    "measured_at": "2027-01-01T08:00:00+01:00",
+    "measured_at": "2027-01-01T16:45:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 640,
@@ -2012,8 +2012,8 @@
    "danube_passau": {
     "label": "Duna · Passau (Németország)",
     "station": "PASSAU DONAU",
-    "cm": 484,
-    "measured_at": "2027-01-01T08:00:00+01:00",
+    "cm": 466,
+    "measured_at": "2027-01-01T16:45:00+01:00",
     "state": "normal",
     "nsw": null,
     "hsw": 780,
