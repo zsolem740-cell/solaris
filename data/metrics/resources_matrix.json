@@ -2,15 +2,15 @@
  "header": {
   "module_id": "M7_RESOURCES",
   "version": "1.0.0",
-  "timestamp": 1798841204,
+  "timestamp": 1798857581,
   "p8_signature": "PHYSICAL_GROUND_TRUTH"
  },
  "core_metrics": {
-  "status": "NOMINAL",
-  "stationarity_G": 1,
-  "noise_S": 0.4,
-  "validity_V": 0.6,
-  "atm_score": 0.16
+  "status": "ANOMALY",
+  "stationarity_G": 0.52,
+  "noise_S": 0,
+  "validity_V": 1,
+  "atm_score": 0
  },
  "dynamic_payload": {
   "place": "Körmend",
@@ -20,24 +20,23 @@
     "type": "measured",
     "source": "GeoSphere Austria TAWES (órás sorok a data/obs_at.json-ból)",
     "unit": "mm/24 h",
-    "value": null,
-    "hours_valid": null,
-    "station": null,
-    "percentile": null,
-    "g": null,
-    "basis": "klimatológiai percentilis, felső farok (P90 fölött csökken)",
-    "note": "a Güssing-adat elavult (> 6 óra)"
+    "value": 0.1,
+    "hours_valid": 24,
+    "station": "GUESSING (23 km)",
+    "percentile": 0.548,
+    "g": 1,
+    "basis": "klimatológiai percentilis, felső farok (P90 fölött csökken)"
    },
    "soil_surface": {
     "label": "Talajnedvesség 0–7 cm",
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.454,
-    "valid_at": "2027-01-01T23:00:00.000Z",
-    "lag_h": -1,
-    "percentile": 0.756,
-    "g": 1,
+    "value": 0.515,
+    "valid_at": "2027-01-02T23:00:00.000Z",
+    "lag_h": -20,
+    "percentile": 1,
+    "g": 0.2,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    },
    "soil_rootzone": {
@@ -45,16 +44,19 @@
     "type": "analysis",
     "source": "ERA5-Land reanalízis (Open-Meteo archívum)",
     "unit": "m³/m³",
-    "value": 0.432,
-    "valid_at": "2027-01-01T23:00:00.000Z",
-    "lag_h": -1,
-    "percentile": 0.403,
-    "g": 1,
+    "value": 0.504,
+    "valid_at": "2027-01-02T23:00:00.000Z",
+    "lag_h": -20,
+    "percentile": 0.998,
+    "g": 0.2,
     "basis": "klimatológiai percentilis (P10–P90 sáv)"
    }
   },
-  "coverage": "2/3",
-  "flags": [],
+  "coverage": "3/3",
+  "flags": [
+   "soil_surface_wet",
+   "soil_rootzone_wet"
+  ],
   "v_min": 0.5,
   "weights_basis": "szakértői becslés",
   "climatology": {
@@ -69,12 +71,6 @@
    "A csatornák súlyai szakértői becslések."
   ],
   "live_24h": [
-   {
-    "t": "2026-12-03T01:59:33.223Z",
-    "hour": "2026-12-03T01",
-    "G": 1,
-    "V": 0.6
-   },
    {
     "t": "2026-12-04T03:04:15.514Z",
     "hour": "2026-12-04T03",
@@ -644,19 +640,15 @@
     "hour": "2027-01-01T22",
     "G": 1,
     "V": 0.6
+   },
+   {
+    "t": "2027-01-02T02:39:41.688Z",
+    "hour": "2027-01-02T02",
+    "G": 0.52,
+    "V": 1
    }
   ],
   "daily_30d": [
-   {
-    "date": "2026-12-03",
-    "n": 1,
-    "v_sum": 0.6,
-    "n_g": 1,
-    "g_sum": 1,
-    "G_min": 1,
-    "G_avg": 1,
-    "V_avg": 0.6
-   },
    {
     "date": "2026-12-04",
     "n": 3,
@@ -946,6 +938,16 @@
     "G_min": 1,
     "G_avg": 1,
     "V_avg": 0.6
+   },
+   {
+    "date": "2027-01-02",
+    "n": 1,
+    "v_sum": 1,
+    "n_g": 1,
+    "g_sum": 0.52,
+    "G_min": 0.52,
+    "G_avg": 0.52,
+    "V_avg": 1
    }
   ],
   "monthly_12m": [
@@ -971,13 +973,13 @@
    },
    {
     "month": "2027-01",
-    "n": 4,
-    "v_sum": 2.4,
-    "n_g": 4,
-    "g_sum": 4,
-    "G_min": 1,
-    "G_avg": 1,
-    "V_avg": 0.6
+    "n": 5,
+    "v_sum": 3.4,
+    "n_g": 5,
+    "g_sum": 4.52,
+    "G_min": 0.52,
+    "G_avg": 0.904,
+    "V_avg": 0.68
    }
   ]
  },
